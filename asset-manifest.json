@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/quizverse/static/css/main.38885683.css",
+    "main.js": "/quizverse/static/js/main.b64f692e.js",
+    "index.html": "/quizverse/index.html",
+    "main.38885683.css.map": "/quizverse/static/css/main.38885683.css.map",
+    "main.b64f692e.js.map": "/quizverse/static/js/main.b64f692e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38885683.css",
+    "static/js/main.b64f692e.js"
+  ]
+}
